@@ -2,6 +2,8 @@
 
 A Tampermonkey user script that adds a quick one-click "Delete" button (×) next to each chat in Google Gemini's sidebar. This bypasses the need to click the three dots, select delete, and confirm in the dialog.
 
+![Screenshot of the Fast Delete Button](screenshot.png)
+
 ## Features
 - 🚀 **One-Click Deletion:** Deletes a chat instantly directly from the sidebar.
 - 🎨 **Seamless UI:** The delete button is cleanly integrated into the chat history item.
