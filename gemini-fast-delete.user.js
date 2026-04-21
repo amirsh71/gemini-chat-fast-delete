@@ -6,8 +6,8 @@
 // @author       Amir
 // @match        https://gemini.google.com/*
 // @grant        none
-// @updateURL    https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/gemini-chat-fast-delete/main/gemini-fast-delete.user.js
-// @downloadURL  https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/gemini-chat-fast-delete/main/gemini-fast-delete.user.js
+// @updateURL    https://raw.githubusercontent.com/amirsh71/gemini-chat-fast-delete/main/gemini-fast-delete.user.js
+// @downloadURL  https://raw.githubusercontent.com/amirsh71/gemini-chat-fast-delete/main/gemini-fast-delete.user.js
 // ==/UserScript==
 
 (function() {

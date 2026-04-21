@@ -12,7 +12,7 @@ A Tampermonkey user script that adds a quick one-click "Delete" button (×) next
 ## Installation
 
 1. Install the [Tampermonkey](https://www.tampermonkey.net/) extension for your browser.
-2. [Click here to install the script](https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/gemini-chat-fast-delete/main/gemini-fast-delete.user.js).
+2. [Click here to install the script](https://raw.githubusercontent.com/amirsh71/gemini-chat-fast-delete/main/gemini-fast-delete.user.js).
 3. Confirm the installation in the Tampermonkey tab that opens.
 4. Refresh your [Google Gemini](https://gemini.google.com/) page.
 
